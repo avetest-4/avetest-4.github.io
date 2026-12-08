@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as t,_t as i,jt as n,wt as s}from"./C8gzw2uc.js";import{b as e}from"./C-a0kFw7.js";function o(t,s){const o=n({});function a(i){for(const n of i.keys){const s=new e(t.value?.[n]??"");o[n]=s.isFinite()?s.div(i.scale).toFixed():""}}return i(t,()=>s().forEach(a),{immediate:!0}),{view:o,sync:a,input:function(i,n,s){const a=String(n??"").replace(/-|[^\d.]/g,"");o[i]=a;const c=new e(a);t.value[i]=c.isFinite()?c.times(s).toNumber():""}}}s(),t();export{o as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as s,E as t,P as a,tt as o}from"./C8gzw2uc.js";import{t as r}from"./Cf7_RKMv.js";s();var m=a({__name:"index",setup:s=>(s,a)=>(o(),t(r,{"is-monitor":!0}))});export{m as default};

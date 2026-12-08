@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Jt as s,Z as r,er as e}from"./CwS__szq.js";import{It as a,wt as n}from"./C8gzw2uc.js";n();var t=a(""),d=a("");function o(s){t.value=s}function c(){const r=s();if(!r.evmAddress)return"";const e=t.value;return e&&(r.walletList||[]).some(s=>s?.evmAddress===e)?e:r.evmAddress}function i(){const s=e();return(s.address&&r(s.chain)?s.address:"")||c()}function u(){const s=e();return s.address&&r(s.chain)?s.address:c()}function m(){const r=e(),a=s();return!r.address&&!!a.evmAddress&&!!a.accessToken}export{m as a,d as i,u as n,o,i as r,c as t};
